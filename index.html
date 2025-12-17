@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cajas de Colores Breakpoints</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Altura 150px */
+        .cUno, .cDos, .cTres, .cCuatro,
+        .cSiete, .cOcho, .cNueve {
+            height: 150px;
+        }
+
+        /* Altura 400px */
+        .cCinco, .cSeis,
+        .cDiez, .cOnce, .cDoce, .cTrece, .cCatorce, .cQuince {
+            height: 400px;
+        }
+
+        /* Colores */
+        .cUno { background:#012030; }
+        .cDos { background:#13678A; }
+        .cTres { background:#45C4B0; }
+        .cCuatro { background:#9AEBA3; }
+
+        .cCinco { background:#DAFDBA; }
+        .cSeis { background:#012030; }
+
+        .cSiete { background:#13678A; }
+        .cOcho { background:#45C4B0; }
+        .cNueve { background:#9AEBA3; }
+        .cDiez { background:#DAFDBA; }
+
+        .cOnce { background:#012030; }
+        .cDoce { background:#13678A; }
+        
+        .cTrece { background:#45C4B0; }
+        .cCatorce { background:#9AEBA3; }
+        .cQuince { background:#DAFDBA; }
+    </style>
+  </head>
+
+  <body>
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- Altura 150px -->
+            <div class="col-12 col-sm-3 cUno">caja</div>
+            <div class="col-12 col-sm-3 cDos">caja</div>
+            <div class="col-12 col-sm-3 cTres">caja</div>
+            <div class="col-12 col-sm-3 cCuatro">caja</div>
+
+            <!-- Altura 400px -->
+            <div class="col-12 col-sm-6 cCinco">caja</div>
+            <div class="col-12 col-sm-6 cSeis">caja</div>
+
+            <!-- Altura 150px (ajustada) -->
+            <div class="col-12 col-sm-4 cSiete">caja</div>
+            <div class="col-12 col-sm-4 cOcho">caja</div>
+            <div class="col-12 col-sm-4 cNueve">caja</div>
+
+            <!-- Altura 400px (ajustada) -->
+            <div class="col-12 col-sm-6 cDiez">caja</div>
+            <div class="col-12 col-sm-6 cOnce">caja</div>
+
+            <div class="col-12 col-sm-6 cDoce">caja</div>
+            <div class="col-12 col-sm-6 cTrece">caja</div>
+
+            <div class="col-12 col-sm-6 cCatorce">caja</div>
+            <div class="col-12 col-sm-6 cQuince">caja</div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
